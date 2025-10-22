@@ -23,7 +23,7 @@ function loadNotes() {
     const text = fs.readFileSync(DATA_FILE, 'utf8');
     const notes = JSON.parse(text);
     if (Array.isArray(notes)) {
-      return notes.sort((a, b) => b.created_at - a.created_at);
+      return notes;
     }
   } catch (e) {}
   return [];
