@@ -113,7 +113,7 @@ const server = http.createServer((req, res) => {
       }
       body += '</ul>';
     }
-    const html = htmlTemplate('Notas', body);
+    const html = htmlTemplate('Notas (node)', body);
     res.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'});
     return res.end(html);
   }
